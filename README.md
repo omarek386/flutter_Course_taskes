@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,50:396685,100:79ADAD&height=210&section=header&text=Flutter%20Course%20Tasks&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Dart%20Fundamentals%20%E2%80%A2%209%20Progressive%20Flutter%20Apps&descSize=18&descAlignY=62&animation=fadeIn" alt="Flutter Course Tasks Header" width="100%" />
+<img src="assets/banner.svg" alt="Flutter Course Tasks Header" width="100%" />
 
 <!-- Stack & Repository Badges (Actual Stack Only) -->
 <p>
@@ -367,6 +367,6 @@ A thorough, factual, file-by-file review of all 13 course tasks — covering per
 </p>
 
 <!-- Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD,50:396685,100:21384A&height=120&section=footer&text=Flutter%20Course%20Tasks%20%E2%80%A2%20Omar%20Khalifa&fontSize=18&fontColor=ffffff&fontAlignY=68" alt="Flutter Course Tasks Footer" width="100%" />
+<img src="assets/footer.svg" alt="Flutter Course Tasks Footer" width="100%" />
 
 </div>

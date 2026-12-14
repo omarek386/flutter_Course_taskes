@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Flutter Course Tasks">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#21384A"/>
+      <stop offset="0.55" stop-color="#396685"/>
+      <stop offset="1" stop-color="#79ADAD"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#g)" d="M0,0 L1200,0 L1200,190 C1000,260 850,150 620,215 C400,275 220,180 0,240 Z"/>
+  <text x="600" y="125" text-anchor="middle" font-family="Manrope, Segoe UI, Arial, sans-serif" font-size="64" font-weight="700" fill="#FFFFFF">Flutter Course Tasks</text>
+  <text x="600" y="185" text-anchor="middle" font-family="Manrope, Segoe UI, Arial, sans-serif" font-size="26" fill="#D8EAEC">Dart Fundamentals • 9 Progressive Flutter Apps</text>
+</svg>
